@@ -45,9 +45,9 @@ Per trasferire l'immagine della distro sulla scheda SD ho usato [Etcher](https:/
 - collego l'alimentatore al RPI
 - dopo un po' ho un sistema linux con interfaccia Kodi funzionante
 - posso usare per il momento la tastiera 
-   + i tasti freccia per muovermi &#187;,
-   + Invio &#23CE; per accettare, 
-   + Esc &241B; per tornare indietro
+   + i tasti freccia per muovermi,
+   + Invio per accettare, 
+   + Esc per tornare indietro
 - mi collego al Wi-fi di casa (o alla ethernet)
 
 ## Usare Netflix
