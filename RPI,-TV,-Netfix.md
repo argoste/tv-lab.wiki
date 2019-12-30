@@ -83,16 +83,16 @@ Trovo il telecomando particolarmente per fruire musica, video, foto dal divano a
 Usare il telecomando del TV per controllare sia la TV stessa, sia Kodi, permette di risparmiare soldi e spazio. 
 Questo sistema funziona così: 
 - l'utente preme un tasto sul telecomando
-- il telecomando invia un segnale infrarosso
-- la TV riceve il segnale
-- la TV invia il segnale tramite HDMI alla RPI
-- la RPI interpreta il segnale come comando
+- il telecomando invia un *segnale* (infrarosso?)
+- la TV riceve il *segnale*
+- la TV invia il *segnale* tramite HDMI alla RPI
+- la RPI interpreta il segnale come *comando*
 
 Come fare:
 - in Kodi vado su `Setting > System > Input`
 - installo il pacchetto corrispondente
 - scelgo `TV remote`
-- associo le funzioni fondamentali ad altrettanti tasti del telecomando
+- associo i *comandi* fondamentali ad altrettanti tasti del telecomando
 
 
 
