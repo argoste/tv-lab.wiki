@@ -48,7 +48,7 @@ Per trasferire l'immagine della distro sulla scheda SD ho usato [Etcher](https:/
    + i tasti freccia per muovermi,
    + Invio per accettare, 
    + Esc per tornare indietro
-- mi collego al Wi-fi di casa (o alla ethernet)
+- mi collego alla rete di casa (tramite cavo o Wi-fi)
 
 ## Usare Netflix
 
@@ -62,7 +62,37 @@ Per trasferire l'immagine della distro sulla scheda SD ho usato [Etcher](https:/
 - al primo accesso, verrà richiesto di installare dell'altro software, accetto.
 - Netflix (per adesso) funzionante!
 
-## 
+## Rendo più leggibile l'interfaccia
+
+- uso la skin di default, 
+- cambio il colore principale (scelgo marrone)
+
+## Dispositivi di input
+
+Si possono usare una quantità di dispositivi di input per controllare Kodi, tra cui:
+
+1. tastiera e mouse USB
+1. gamepad con ricevitore USB
+1. telecomando del TV
+1. telecomando con ricevitore USB
+
+### Telecomando del televisore
+
+Trovo il telecomando particolarmente per fruire musica, video, foto dal divano anche per forza dell'abitudine.
+
+Usare il telecomando del TV per controllare sia la TV stessa, sia Kodi, permette di risparmiare soldi e spazio. 
+Questo sistema funziona così: 
+- l'utente preme un tasto sul telecomando
+- il telecomando invia un segnale infrarosso
+- la TV riceve il segnale
+- la TV invia il segnale tramite HDMI alla RPI
+- la RPI interpreta il segnale come comando
+
+Come fare:
+- in Kodi vado su `Setting > System > Input`
+- installo il pacchetto corrispondente
+- scelgo `TV remote`
+- associo le funzioni fondamentali ad altrettanti tasti del telecomando
 
 
 
