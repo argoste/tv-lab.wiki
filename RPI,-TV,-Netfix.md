@@ -21,7 +21,7 @@ Quello che segue sono appunti sui passi che ho seguito.
 - Una tastiera e un mouse USB (nel mio caso wireless)
 - una chiavetta USB di memoria
 
-## scegliere e procurarsi il software
+## Scegliere e procurarsi il software
 
 Ho deciso che il dispositivo doveva servire solo come media center, che non mi interessava usarlo come desktop.
 
@@ -35,7 +35,7 @@ Tra varie possibilità, ho scelto la distribuzione [LibreELEC](https://libreelec
 
 Per trasferire l'immagine della distro sulla scheda SD ho usato [Etcher](https://www.balena.io/etcher/).
 
-## Primo setup
+## Prima prova
 
 - inserisco la scheda SD nel RPI
 - collego RPI alla TV (HDMI #1) con un cavo DHMI
@@ -43,10 +43,11 @@ Per trasferire l'immagine della distro sulla scheda SD ho usato [Etcher](https:/
 - collego mouse e tastiera a RPI
 - inserisco l'alimentatore nella presa 230V
 - collego l'alimentatore al RPI
-- Dopo un po' ho un sistema linux con interfaccia Kodi funzionante.
+- dopo un po' ho un sistema linux con interfaccia Kodi funzionante
+- posso usare i tasti freccia per muovermi, Invio &#187; per accettare, Esc
 - mi collego al Wi-fi di casa (o alla ethernet)
 
-## usare Netflix
+## Usare Netflix
 
 - Sul laptop scarico l'add-on, ossia il componente aggiuntivo, per vedere Netflix su Kodi; la versione che ho utilizzato è [quella di Stefano Gottardo](https://github.com/CastagnaIT/repository.castagnait).
 - Copio lo zip in questione sulla chiavetta USB.
@@ -57,6 +58,8 @@ Per trasferire l'immagine della distro sulla scheda SD ho usato [Etcher](https:/
 - inserisco le credenziali dell'account Netflix (grazie Sam!)
 - al primo accesso, verrà richiesto di installare dell'altro software, accetto.
 - Netflix (per adesso) funzionante!
+
+##
 
 
 
